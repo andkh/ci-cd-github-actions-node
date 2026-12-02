@@ -23,7 +23,7 @@ jobs:
 
       # 3. Download dependencies
       - name: Install dependencies
-        run: npm ci
+        run: npm install
 
       # 4. Create a project build
       - name: Build project
